@@ -1,0 +1,10 @@
+{
+  "name": "scaffold.core.aws",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.ts",
+  "dependencies": {
+    "scaffold.core.apis": "workspace:*",
+    "scaffold.core.errors": "workspace:*"
+  }
+}

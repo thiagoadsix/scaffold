@@ -1,0 +1,6 @@
+packages:
+  - "apps/*"
+  - "apps/api/core/*"
+  - "apps/api/services/*"
+  - "apps/api/gateway"
+  - "packages/*"

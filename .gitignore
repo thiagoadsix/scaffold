@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+.pnp.*
+
+# Build outputs
+dist/
+build/
+out/
+
+# Turbo
+.turbo/
+
+# TypeScript
+*.tsbuildinfo
+
+# Testing
+coverage/
+*.lcov
+test-results/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Debug
+npm-debug.log*
+pnpm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+
+# Next.js
+.next/
+
+# Expo
+.expo/
+android/
+ios/
+
+# Electron
+apps/app/out/
+apps/app/dist/
+
+# Misc
+*.tgz
+*.zip
+
+# Claude
+.claude/settings.local.json

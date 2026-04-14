@@ -1,0 +1,13 @@
+{
+  "name": "scaffold.service.health",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "serverless offline --stage local"
+  },
+  "dependencies": {
+    "scaffold.core.apis": "workspace:*",
+    "scaffold.core.aws": "workspace:*",
+    "scaffold.core.errors": "workspace:*"
+  }
+}

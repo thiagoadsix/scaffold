@@ -1,0 +1,6 @@
+{
+  "name": "scaffold.core.errors",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.ts"
+}

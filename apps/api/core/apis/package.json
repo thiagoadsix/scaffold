@@ -1,0 +1,9 @@
+{
+  "name": "scaffold.core.apis",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.ts",
+  "dependencies": {
+    "scaffold.core.errors": "workspace:*"
+  }
+}

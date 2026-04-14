@@ -1,0 +1,18 @@
+{
+  "name": "scaffold.gateway",
+  "version": "0.1.0",
+  "description": "Local API Gateway for development",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx server.ts"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "http-proxy-middleware": "^3.0.5"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.1",
+    "tsx": "^4.20.6"
+  }
+}

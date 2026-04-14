@@ -1,0 +1,25 @@
+{
+  "name": "@scaffold/api",
+  "version": "0.1.0",
+  "description": "Scaffold API - Serverless Microservices",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "./scripts/kill-service-ports.sh && dotenv -e .env.local -- pnpm -r --filter './services/*' --filter './gateway' --no-bail --stream --parallel run start",
+    "build": "tsc --noEmit",
+    "lint": "biome check --diagnostic-level=error .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf .serverless dist coverage"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.155",
+    "@types/node": "^25.0.2",
+    "dotenv-cli": "^11.0.0",
+    "serverless": "^4.33.3",
+    "serverless-offline": "^14.4.0",
+    "tsx": "^4.20.6",
+    "vitest": "^4.0.18"
+  }
+}

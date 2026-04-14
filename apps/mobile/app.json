@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Scaffold",
+    "slug": "scaffold",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "scaffold",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "bundleIdentifier": "com.scaffold.app",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.scaffold.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": ["expo-router", "expo-font"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
