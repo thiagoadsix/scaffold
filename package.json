@@ -9,7 +9,7 @@
     "dev": "pnpm --filter @scaffold/api dev & pnpm --filter @scaffold/web dev",
     "dev:api": "pnpm --filter @scaffold/api dev",
     "dev:web": "pnpm --filter @scaffold/web dev",
-    "dev:app": "pnpm --filter @scaffold/app dev",
+    "dev:desktop": "pnpm --filter @scaffold/desktop dev",
     "dev:mobile": "pnpm --filter @scaffold/mobile start",
     "build": "turbo build",
     "lint": "turbo lint",

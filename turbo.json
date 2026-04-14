@@ -4,7 +4,7 @@
   "tasks": {
     "build": {
       "dependsOn": ["^build"],
-      "outputs": ["dist/**", ".next/**", "!.next/cache/**"]
+      "outputs": ["dist/**", "dist-electron/**", ".next/**", "!.next/cache/**"]
     },
     "@scaffold/web#build": {
       "env": ["NEXT_PUBLIC_*"]

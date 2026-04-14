@@ -44,8 +44,10 @@ android/
 ios/
 
 # Electron
-apps/app/out/
-apps/app/dist/
+apps/desktop/out/
+apps/desktop/dist/
+apps/desktop/dist-electron/
+apps/desktop/release/
 
 # Misc
 *.tgz

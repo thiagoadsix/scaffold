@@ -1,0 +1,27 @@
+{
+  "appId": "com.scaffold.desktop",
+  "productName": "Act",
+  "asar": true,
+  "directories": {
+    "output": "release/${version}"
+  },
+  "files": ["dist", "dist-electron"],
+  "mac": {
+    "target": ["dmg", "zip"],
+    "artifactName": "${productName}-Mac-${version}-Installer.${ext}"
+  },
+  "win": {
+    "target": ["nsis", "zip"],
+    "artifactName": "${productName}-Win-${version}-Installer.${ext}"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "deleteAppDataOnUninstall": false,
+    "perMachine": false
+  },
+  "linux": {
+    "target": ["AppImage", "deb", "rpm", "tar.gz"],
+    "artifactName": "${productName}-Linux-${version}.${ext}"
+  }
+}
